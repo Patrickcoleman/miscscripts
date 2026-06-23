@@ -3,9 +3,7 @@ def SecondstoFilled(row, seconds):
 
     for i in range(row + 1):
         minusvalue += 5 ** i
-
     ticktime = 5 ** row
-    rowtime = 5 ** (row + 1)
     lit = 0
     rem = 0
     if seconds > 0:
